@@ -1,0 +1,9 @@
+{
+  "id": "help-2026-11-30-projects-beta-for-team-and-enterprise-plans",
+  "source": "help-center",
+  "date": "2026-11-30",
+  "title": "Projects (beta) for Team and Enterprise plans",
+  "summary": "Team এবং Enterprise plan-এর জন্য projects-এর নতুন version এখন beta-তে এসেছে। এতে ব্যবহারকারীরা একটি conversation-এর মধ্যেই Claude-কে একসঙ্গে অনেক সম্পর্কিত কাজ দিতে পারেন। একজন owner Organization settings থেকে এটি চালু করতে পারেন। যোগ্য Team organization-এর জন্য এটি ৯ ডিসেম্বর থেকে নিজে থেকেই চালু হতে শুরু করবে, তবে owner \"Keep disabled\" বেছে নিলে চালু হবে না।",
+  "originalEn": "The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects \"Keep disabled.\" For more information, see **[Turn on the new version of projects for your Team or Enterprise organization](https://support.claude.com/en/articles/18672918)**.",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes"
+}
