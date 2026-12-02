@@ -1,0 +1,9 @@
+{
+  "id": "help-2026-12-01-claude-for-apple-watch",
+  "source": "help-center",
+  "date": "2026-12-01",
+  "title": "Claude for Apple Watch",
+  "summary": "এখন Apple Watch থেকেই Claude-এর সাথে ভয়েসে কথা বলা যাবে। Claude for Apple Watch সব প্ল্যানে (Free, Pro, Max, Ultra, Team ও Enterprise) পাওয়া যায়, তবে Enterprise প্ল্যানে এটি ডিফল্টভাবে বন্ধ থাকে। এটি Claude for Intune-এ এবং কিছু প্রতিষ্ঠানের জন্য उपलब्ध নয়; প্রয়োজনীয় শর্ত ও সেটআপের জন্য সাপোর্ট আর্টিকেল দেখুন।",
+  "originalEn": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by default on Enterprise plans and isn't available in Claude for Intune or to some organizations. For requirements and setup, see **[Use Claude for Apple Watch](https://support.claude.com/en/articles/18637277)**.",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes"
+}
