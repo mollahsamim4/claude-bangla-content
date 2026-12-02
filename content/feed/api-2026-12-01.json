@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-01",
+  "source": "claude-api",
+  "date": "2026-12-01",
+  "title": "Claude API — December 1, 2026",
+  "summary": "Claude Managed Agents এখন Amazon Bedrock-এ beta হিসেবে চালু হয়েছে। এটি AWS নিজে পরিচালনা করে এবং আপনার ব্যবহারের বিলও AWS-ই করে। কে এটি ব্যবহার করতে পারবে তা AWS IAM দিয়ে নিয়ন্ত্রণ করা হয়, তাই AWS-এর অ্যাকাউন্ট ও অনুমতির ব্যবস্থার মধ্যেই এটি ব্যবহার করা যায়।",
+  "originalEn": "* We’ve launched [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See [Claude in Amazon Bedrock](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#claude-managed-agents).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
