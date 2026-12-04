@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-04",
+  "source": "claude-api",
+  "date": "2026-12-04",
+  "title": "Claude API — December 4, 2026",
+  "summary": "Claude Enterprise organization-গুলোর জন্য Inference hooks-এর File checks এখন beta হিসেবে পাওয়া যাচ্ছে। এর ফলে আপনার AI security server কিছু ফাইল allow বা deny করতে পারবে, যেগুলো সদস্যরা claude.ai-তে upload করেন। এই যাচাই ফাইলগুলো store হওয়ার আগেই করা হয়, তাই প্রতিষ্ঠানের ফাইল নিরাপত্তা নিয়ন্ত্রণ করা সহজ হয়।",
+  "originalEn": "* [File checks](https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks) for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
