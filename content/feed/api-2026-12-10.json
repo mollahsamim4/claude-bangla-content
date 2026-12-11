@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-10",
+  "source": "claude-api",
+  "date": "2026-12-10",
+  "title": "Claude API — December 10, 2026",
+  "summary": "এখন Admin API ব্যবহার করে Claude Enterprise সংস্থার ব্যবহার ও খরচ ভাগ করার জন্য project tags পরিচালনা করা যায়। নিজের সিস্টেম থেকেই tag key-এর তালিকা দেখা, তাতে নতুন value যোগ করা এবং claude.ai projects-এ tags বসানো সম্ভব; এই Admin API এখনো beta অবস্থায় আছে। এছাড়া Message Batch-এর অনুরোধ প্রক্রিয়া হলে API এখন প্রতিটির জন্য `anthropic.messages.create` spans পাঠায়, যাতে Full content থাকলে prompt ও উত্তরও থাকে। কোনো batch-এর জন্য এটি বন্ধ করতে চাইলে create অনুরোধে sampled flag বন্ধ রেখে `traceparent` header পাঠাতে হবে।",
+  "originalEn": "* You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See [Classify Claude Enterprise usage and cost with project tags](https://platform.claude.com/docs/en/manage-claude/project-tags).\n* The API emits [`anthropic.messages.create`](https://platform.claude.com/docs/en/api/opentelemetry/spans#anthropic-messages-create-in-a-message-batch) spans for the requests in a [Message Batch](https://platform.claude.com/docs/en/build-with-claude/batch-processing) when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a `traceparent` header with the sampled flag off.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
