@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-11",
+  "source": "claude-api",
+  "date": "2026-12-11",
+  "title": "Claude API — December 11, 2026",
+  "summary": "Compliance API এখন new projects experience-এর projects এবং সেগুলোর files delete করতে পারে। এই ধরনের project delete করলে তার remote sessions-ও মুছে যায়, ফলে সেই sessions-এ চলতে থাকা chats প্রভাবিত হতে পারে। তাই যা রাখা দরকার, delete করার আগে তা export করে নেওয়া ভালো।",
+  "originalEn": "* The [Compliance API](https://platform.claude.com/docs/en/manage-claude/compliance-api) can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See [Delete a project or file in the new projects experience](https://platform.claude.com/docs/en/manage-claude/compliance-content-data#delete-a-project-or-file-in-the-new-projects-experience).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
