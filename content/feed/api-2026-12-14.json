@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-14",
+  "source": "claude-api",
+  "date": "2026-12-14",
+  "title": "Claude API — December 14, 2026",
+  "summary": "Plugins API এখন beta থেকে বেরিয়ে এসেছে, তাই আর `ce-plugins-2026-09-01` beta header দিতে হবে না; তবে header ছাড়া request পাঠালে একটি বৈধ `anthropic-version` header দিতে হবে। এখন response-এর `content_scan.reason` মানে hyphen-এর বদলে underscore থাকে, যেমন `credential-exposure` হয়ে যায় `credential_exposure`, কিন্তু যেসব SDK ও `ant` CLI release এই header পাঠায় সেগুলোতে hyphen-ই থাকবে, তাই upgrade করার আগে এই মানগুলো মেলানো কোড দেখে নিন। Claude Enterprise organization-গুলো এই API দিয়ে নিজেদের plugin-এর তালিকা রাখতে, নিজস্ব pipeline থেকে নতুন version publish করতে এবং কে কোন plugin ব্যবহার করতে পারবে তা নিয়ন্ত্রণ করতে পারবে।",
+  "originalEn": "* The [Plugins API](https://platform.claude.com/docs/en/manage-claude/plugins-api) is out of beta and no longer requires the `ce-plugins-2026-09-01` beta header. A request without the header must include a valid `anthropic-version` header. Its response has `content_scan.reason` values with underscores in place of hyphens, such as `credential_exposure` for `credential-exposure`. SDK and `ant` CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
