@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-16",
+  "source": "claude-api",
+  "date": "2026-12-16",
+  "title": "Claude API — December 16, 2026",
+  "summary": "API tracing এখন advisor tool যে model-কে কল করে সেই কলগুলোও ট্র্যাক করে। প্রতিটি কলের জন্য একটি `anthropic.model_request` span থাকে, যেখানে advisor-এর model আর token usage দেখা যায়। একই সঙ্গে Managed Agents sessions-এর compaction-ও এখন ট্রেসিংয়ের আওতায় এসেছে, আর compaction-এর model ও token usage এখন তার model request-এর span-এ থাকে। তাই আগে যদি এই তথ্য `anthropic.compaction` span থেকে পড়ার query লিখে থাকেন, সেগুলো আপডেট করতে হবে।",
+  "originalEn": "* [API tracing](https://platform.claude.com/docs/en/manage-claude/opentelemetry/api) now covers the [advisor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool)’s calls to its model. Each call has an [`anthropic.model_request`](https://platform.claude.com/docs/en/api/opentelemetry/spans#anthropic-model-request) span with the advisor’s model and token usage.\n* [API tracing](https://platform.claude.com/docs/en/manage-claude/opentelemetry/api) now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See [`anthropic.compaction`](https://platform.claude.com/docs/en/api/opentelemetry/spans#anthropic-compaction).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
