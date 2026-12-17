@@ -1,0 +1,9 @@
+{
+  "id": "api-2026-12-17",
+  "source": "claude-api",
+  "date": "2026-12-17",
+  "title": "Claude API — December 17, 2026",
+  "summary": "এখন অনুমোদিত কোম্পানিগুলো তাদের নিজেদের যোগ্য গ্রাহকদের কাছে Enterprise Frontier Safeguards (EFS) অফার করতে পারবে। এই সুবিধাটি বর্তমানে beta পর্যায়ে আছে। এর মানে, যেসব কোম্পানি অনুমোদন পেয়েছে তারা এখন নিজেদের গ্রাহকদেরও এই সুরক্ষা সেবা দিতে পারবে। কোন প্ল্যাটফর্মে এটি পাওয়া যাচ্ছে তা ডকুমেন্টেশনে দেখা যাবে।",
+  "originalEn": "* Approved companies can now offer [Enterprise Frontier Safeguards](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview) (EFS) to their own eligible customers. Offering EFS is in beta. See [Offer Enterprise Frontier Safeguards to your customers](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms) and the [platforms where it’s available](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms#feature-availability).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+}
