@@ -1,0 +1,9 @@
+{
+  "id": "claude-code-2-1-356",
+  "source": "claude-code",
+  "date": "2026-12-22",
+  "title": "Claude Code 2.1.356",
+  "summary": "Claude Code 2.1.356 সংস্করণে কিছু bug ঠিক করা হয়েছে এবং reliability উন্নত করা হয়েছে। এর ফলে টুলটি আগের চেয়ে আরও স্থিতিশীলভাবে কাজ করবে। এই আপডেটে নতুন কোনো বড় feature যোগ হয়নি।",
+  "originalEn": "- Bug fixes and reliability improvements",
+  "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+}
