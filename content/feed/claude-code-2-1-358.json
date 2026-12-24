@@ -1,0 +1,9 @@
+{
+  "id": "claude-code-2-1-358",
+  "source": "claude-code",
+  "date": "2026-12-24",
+  "title": "Claude Code 2.1.358",
+  "summary": "Windows-এ Git Bash ব্যবহার করার সময় auto mode এখন আরও ভালোভাবে কাজ করে। যদি `rm` কমান্ডের টার্গেট সরাসরি লেখা না থাকে, যেমন `cd out && rm -rf *`, তাহলে auto mode আগের মতো জিজ্ঞেস করে বা কমান্ড প্রত্যাখ্যান করে না, বরং কমান্ডটি নিজেই যাচাই করে দেখে। এতে কাজ আরও মসৃণ হয়।",
+  "originalEn": "- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+  "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+}
